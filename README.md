@@ -33,3 +33,7 @@ npm run dev
 ```
 
 Run `npm run lint` and `npm run build` from the same directory to check the React app.
+
+## GitHub Pages
+
+Pages serves the static Retro Room Studio from `docs/` on `master`. Edit `revamp/` and run `node scripts/pages.mjs --write` with Node 24 to refresh the generated files before committing. Add new public assets to the list in the script. Run `node scripts/pages.mjs` to check the published files locally without changing them.
